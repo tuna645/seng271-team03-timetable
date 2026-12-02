@@ -1,0 +1,9 @@
+code,title,year,instructorId,theoryHours,labHours,students,roomType
+SENG101,Introduction to Software Engineering,1,101,3,2,70,Classroom
+SENG201,Object-Oriented Programming,2,102,3,2,55,Laboratory
+SENG203,Data Structures,2,101,3,2,38,Laboratory
+SENG301,Software Architecture,3,103,3,0,45,Classroom
+SENG305,Software Testing,3,104,3,0,40,Classroom
+SENG401,Software Project Management,4,105,2,2,30,Classroom
+SENG299,Invalid Hours Test,2,102,three,2,40,Classroom
+SENG399,Missing Instructor Test,3,999,3,0,35,Classroom

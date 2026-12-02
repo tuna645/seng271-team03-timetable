@@ -1,0 +1,6 @@
+101;Dr. Kaya;Mon 09:00-12:00;none
+102;Dr. Demir;Mon,Wed,Fri;none
+103;Dr. Yildiz;none;none
+104;Dr. Sahin;Fri 09:00-17:00;none
+105;Dr. Aksoy;none;morning
+106;Dr. Kaya
