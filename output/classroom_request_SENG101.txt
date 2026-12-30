@@ -1,0 +1,18 @@
+Subject: Classroom / Laboratory Request for SENG101
+
+Dear Dean's Office / Timetable Coordinator,
+
+We kindly request an additional room allocation for the following course session that could not be placed due to room capacity/availability constraints:
+
+  Course Code        : SENG101
+  Course Title       : Introduction to Software Engineering
+  Session            : SENG101-L (2 hours)
+  Instructor         : Dr. Kaya
+  Student Count      : 70
+  Required Room Type : Laboratory
+  Suggested Time     : Tue 09:00-11:00
+
+Thank you for your support.
+
+Best regards,
+Software Engineering Department

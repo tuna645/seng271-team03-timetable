@@ -1,0 +1,18 @@
+Subject: Classroom / Laboratory Request for SENG201
+
+Dear Dean's Office / Timetable Coordinator,
+
+We kindly request an additional room allocation for the following course session that could not be placed due to room capacity/availability constraints:
+
+  Course Code        : SENG201
+  Course Title       : Object-Oriented Programming
+  Session            : SENG201-L (2 hours)
+  Instructor         : Dr. Demir
+  Student Count      : 55
+  Required Room Type : Laboratory
+  Suggested Time     : Tue 15:00-17:00
+
+Thank you for your support.
+
+Best regards,
+Software Engineering Department

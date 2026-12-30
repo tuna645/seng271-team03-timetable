@@ -49,6 +49,12 @@ public class Main {
                 return;
             }
             scheduler.getTimetable().printGrid(year, scheduler.getInstructors());
+            for (Session s : scheduler.getUnscheduledSessions()) {
+                if (s.getCourse().getYear() == year) {
+                    System.out.println("Not scheduled for Year " + year + ": "
+                            + s.getName() + " (" + s.getHours() + " h) -> see option 5");
+                }
+            }
         } catch (NumberFormatException e) {
             System.out.println("Invalid year group. Please enter a number between 1 and 4.");
         }
