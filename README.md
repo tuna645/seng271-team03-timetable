@@ -10,6 +10,9 @@ Console-based Java application that reads course, instructor, room, and constrai
 | Member A | Tuna Eser | tuna645 |
 | Member B | Levent Gürel | LeventG08 |
 
+## Google Drive
+- Project Folder: https://drive.google.com/drive/u/0/folders/1fI58xLvDKoqY5at4-DjDKZMcVXO8ltHs
+
 ## Requirements
 - Java JDK 21 or 25
 - No external libraries
